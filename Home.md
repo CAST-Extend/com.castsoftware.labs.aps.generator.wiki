@@ -133,7 +133,7 @@ Custom objects will be created in Analysis Service as follow:
 ## List of custom objects
 | ID          | Custom object type    | 
 | ------------|:--------:|:----------------------|
-| 3806005     | CallTo_APS_PROG_DEFN         |
+| 3806005     | CallTo_APS_PROG_DEFN|
 | 3806006     | CallTo_APS_AMC_DEFN       |
 | 3806007     | CallTo_APS_SCREEN           |
 | 3806008     |  CallTo_APS_DATA_DEFN          |
