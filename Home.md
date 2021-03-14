@@ -97,7 +97,7 @@ Preprocessing with start_appl.py is required to get correct results.
 
 Create manually a **single Analysis Unit** for all the languages and select the **root** of source code in **Deploy folder**.  
 CAST-MS screen-shot:   
-![CMS AU](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Create%20UA%20AU%20with%202%20languages.png)
+![CMS AU](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.aps.generator/blob/main/AU%20Selection.JPG)
 
 <a name="analysis"></a>
 ## Analysis processing
