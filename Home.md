@@ -119,7 +119,7 @@ As for any analysis, the following checks must be performed in order to ensure c
 
 * Check Analysis Unit content
   * Check at least that the **AU content** has a reasonable number of APS Microfocus APS Generator objects, in line with the source code delivered.    
-![AU content](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/AU%20content.png) 
+![AU content](https://github.com/CAST-Extend/com.castsoftware.labs.aps.generator/blob/main/APS_generator_AU_Content.JPG) 
 
 
 - Use **UA Assistant** tool, Preview feature to test interactively a few source files (preprocessed ones).
