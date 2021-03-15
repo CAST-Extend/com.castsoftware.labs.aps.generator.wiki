@@ -177,18 +177,8 @@ BEGIN_PROGRAM and END_PROGRAM : these are the tags inserted by CAST preprocessor
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
-![3 programs](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/GV%20-%20call%20to%20program.png)
+![Complete_Flow](https://github.com/CAST-Extend/com.castsoftware.labs.aps.generator/blob/main/APS%20Generator%20complete%20flow.JPG)
 
-![Same with escalated links](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/GV%20-%20call%20to%20program%20escalated.png) 
-
-![JCL_to_IDEAL](https://github.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/blob/main/JCL_to_IDEAL.png)
-
-
-![Ideal_Program_Main_Procedure](https://github.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/blob/main/Ideal_Program_To_Ideal_MainProcedure.png)
-
-![Ideal_to_cobol](https://github.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/blob/main/Ideal_to_Cobol.JPG)
-
-![Ideal_to_Asm](https://github.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/blob/main/Ideal_to_Asm.JPG)
 
 <a name="rules"></a>
 ## List of quality rules 
