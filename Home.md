@@ -152,26 +152,28 @@ Custom objects will be created in Analysis Service as follow:
 | 3805004     | APS_PROG_DEFN     |
 | 3805006     |    APS_RPT_DEFN  |
 
+
 <a name="links"></a>
 ## List of links between custom objects
-| link type       | Caller type     | Callee type     | Detection pattern (as of v1.1.0)                                | 
+| link type| Caller type     | Callee type     | Detection pattern (as of v1.1.0)    | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| callLink        | IDEAL Program   |  IDEAL Program  | USES-PROGRAM aProgram     (link removed since v1.2.1)           |
-| callLink        | IDEAL Program   |  Cobol/Assembler/PLI Programs  | Matching Ideal Program(With Only PARAMETER-DATA) names with Cobol/ASM/PLI Programs          |
-| callGotoLink    | IDEAL Program   |  1st IDEAL Procedure| 1st Procedure defined in the Ideal Program                  |
-| callProgLink    | IDEAL Procedure |  IDEAL Program  | CALL aProgram                                                   |
-| accessExecLink  | IDEAL Procedure |  IDEAL Procedure| DO aProcedure                                                   |
-| includeLink     | IDEAL Program   |  IDEAL Panel    | USES-PANEL aPanel                                               |
-| includeLink     | IDEAL Program   |  IDEAL Report   | USES-REPORT aReport                                             |
-| accessWriteLink | IDEAL Procedure |  IDEAL Report   | PRODUCE aReport                                                 |
-| useSelectLink   | IDEAL Program/IDEAL Procedure| DATACOM DataView |  CAST_READ_ACCESS*                                |
-| useInsertLink   | IDEAL Procedure  |  DATACOM DataView | FOR[ \t]+NEW[ \t] aDataView                                  |
-| useUpdateLink   | IDEAL Procedure  |  DATACOM DataView | CAST_WRITE_ACCESS*                                           |
-| referLink       | IDEAL Procedure  |  DATACOM DataView | USES-DATAVIEW aDataView (link removed since v1.2.1)          |
-| referLink (TO BE changed)       | IDEAL Procedure  |  DATACOM DataView | FOR[ \t]+(THE)*[ \t]*(FIRST|EACH)            |
-| monitorLink     | IDEAL Procedure  |  DATACOM Key      | CAST_USE_INDEX*                                              |
-| useSelectLink   | DATACOM DataView |  DATACOM Table    | -BTG ELEMENT, aTable                                         |
-| useLink         | DATACOM DataView |  DATACOM Database | WIP, not yet implemented                                     |
+| callLink | APS_APPL_DEFN   |  CallTo_APS_PROG_DEFN  | Call from Application definition file to APS Program|
+| callLink | APS_APPL_DEFN	 |  CallTo_APS_SCREEN  | Call from Application definition file to APS Screen|
+| callLink	      | APS_APPL_DEFN	 |  CallTo_APS_RPT_DEFN| Call from Application definition file to APS Report|
+| callLink	      | APS_APPL_DEFN	 |  CallTo_APS_DATA_DEFN  | Call from Application definition file to APS Data     |
+| callLink	      | APS_APPL_DEFN	 |  CallTo_APSDDISRC| Call from Application definition file to APS DDI Source file    |
+| callLink	      | APS_APPL_DEFN	 |  CallTo_APS_AMC_DEFN    | Call from Application definition file to APS User Macros |
+| matchLink     | Cobol Program	 |  APS VSAM  | Match Link between Cobol Program and APS Vsam|
+| matchLink  	| APS_PROG_DEFN	 |  Cobol Program  | Match Link between APS Program and Cobol Program   |
+| callLink   | CallTo_APS_PROG_DEFN| APS_PROG_DEFN |  Call from CallTo_APS_PROG_DEFN to APS Program    |
+| callLink   | CallTo_APS_AMC_DEFN  |  APS_AMC_DEFN | Call from CallTo_APS_AMC_DEFN to APS User Macros      |
+| callLink   | CallTo_APSDDISRC  |  APSDDISRC | Call from CallTo_APSDDISRC to APS DDI Source file       |
+| callLink   | CallTo_APS_DATA_DEFN  |  APS_DATA_DEFN | Call from CallTo_APS_DATA_DEFN to APS_DATA_DEFN |
+| callLink   | CallTo_APS_AMC_DEFN |  APS_AMC_DEFN    | Call from CallTo_APS_AMC_DEFN to APS_AMC_DEFN|
+| accessReadLink   | CallTo_APS_SCREEN  |  APS_SCREEN | accessReadLink between CallTo_APS_SCREEN andAPS_SCREEN|
+| accessWriteLink   | CallTo_APS_SCREEN  |  APS_SCREEN | accessWriteLink between CallTo_APS_SCREEN and    APS_SCREEN|
+| accessLink   | CallTo_APS_SCREEN  |  APS_SCREEN | accessLink between CallTo_APS_SCREEN and    APS_SCREEN|
+| callLink   | CallTo_APS_RPT_DEFN  |  APSRPT | Call from callLink to APS Report   |
 
 BEGIN_PROGRAM and END_PROGRAM : these are the tags inserted by CAST preprocessor  to help the UA engine.       
 
