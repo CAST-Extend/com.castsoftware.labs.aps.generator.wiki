@@ -28,12 +28,19 @@ The extension is published under GNU LGPL v3 open source license
 # Introduction 
 This extension adds support for **Microfocus APS generator** source code.  
 It modelize the main artifacts as following.
+
 APS Application Definition file
+
 APS Data definition file
+
 APS Program file
+
 APS Report file
+
 APS Screen File
+
 APS DDI Source file
+
 APS User Macros
 
 <a name="situation"></a>
