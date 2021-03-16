@@ -85,15 +85,15 @@ Source code should be delivered into separate folders for each type.
 The source code need to be delivered in ASCII or UTF-8 encoding.
 Each program / panel / report should come into a separate source files* with the following file extensions (they will be set by the preprocessor):   
 
-| Source Type         | Required Extension|  Mandatory/Optional |  Comment                                                   |
-| ------------------- | ----------------- |  ------------------ | ---------------------------------------------------------- |
-| APS Appl Definition file    | *.AAP             |                     | See below sample screen-shot                               |
-| APS Data      | *.ADS            |  Optional           | See below sample screen-shot                               |
-| APS Program file     | *.APG           |  Optional           | See below sample screen-shot                               |
-| APS Report | *.ARP             |                     | See below sample screen-shot                               |
-| APS Screen | *.ASC            |                     | See below sample screen-shot                               |
-| APS DDI | *.ADD            |                     | See below sample screen-shot                               |
-| APS User Macros | *.AMC            |                     | See below sample screen-shot                               |
+| Source Type         | Required Extension|  Mandatory/Optional |  
+| ------------------- | ----------------- |  ------------------ |
+| APS Appl Definition file    | *.AAP             |                     | 
+| APS Data      | *.ADS            |  |
+| APS Program file     | *.APG           |  | 
+| APS Report | *.ARP             |                     | 
+| APS Screen | *.ASC            |                     | 
+| APS DDI | *.ADD            |                     |
+| APS User Macros | *.AMC            |                     | 
 
 
 <a name="preprocessing "></a>
