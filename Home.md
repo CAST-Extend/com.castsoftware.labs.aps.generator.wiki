@@ -62,9 +62,7 @@ This extension is compatible with **all AIP versions 8.3.x**
 <a name="supporteddbms"></a>
 # Supported DBMS servers (for Quality Rules)  
 
-For memory : 
-Oracle (SQL procedures in v0.5.0).   
-CSS 2, 3 and 4 : TOBE.   
+CSS 4
 
 <a name="configuration"></a>
 # Configuration instructions
