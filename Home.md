@@ -202,3 +202,4 @@ None
 <a name="rn"></a>
 # Release Notes
 ## Version 1.0.0
+Initial version created by Labs Community.
