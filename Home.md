@@ -69,7 +69,12 @@ This extension is compatible with **all AIP versions 8.3.x**
 <a name="supporteddbms"></a>
 # Supported DBMS servers (for Quality Rules)  
 
-CSS 4
+
+This extension is compatible with the following DBMS servers (hosting the Analysis Service):
+
+| CAST AIP release       | CSS3 | CSS4| PG On Linux|
+| -----------------------|:----:|:------:|:--------: |
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
 
 <a name="configuration"></a>
 # Configuration instructions
